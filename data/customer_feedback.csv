@@ -1,0 +1,307 @@
+
+review,sentiment
+"The product is excellent and I love it",Positive
+"Very happy with the service",Positive
+"Great quality and fast delivery",Positive
+"I am satisfied with this purchase",Positive
+"Absolutely wonderful experience",Positive
+"The product is amazing",Positive
+"Customer support was very helpful",Positive
+"Good value for money",Positive
+"I really like this product",Positive
+"Delivery was quick and perfect",Positive
+"Excellent customer service",Positive
+"The product works perfectly",Positive
+"I am very pleased with the quality",Positive
+"Fast delivery and excellent packaging",Positive
+"This product exceeded my expectations",Positive
+"Friendly staff and great service",Positive
+"I would definitely recommend this product",Positive
+"Very useful and easy to use",Positive
+"Fantastic shopping experience",Positive
+"Everything was perfect",Positive
+"The product is terrible",Negative
+"Very disappointed with the service",Negative
+"Poor quality and bad experience",Negative
+"I hate this product",Negative
+"Customer support was very rude",Negative
+"The delivery was very late",Negative
+"Not worth the money",Negative
+"Completely unhappy with my purchase",Negative
+"This is the worst product",Negative
+"I will never buy this again",Negative
+"The product stopped working quickly",Negative
+"Very poor customer service",Negative
+"The item arrived damaged",Negative
+"I regret buying this product",Negative
+"Terrible quality and expensive price",Negative
+"The website was difficult to use",Negative
+"My order was cancelled without explanation",Negative
+"Not satisfied with the purchase",Negative
+"The product does not work properly",Negative
+"Very slow delivery service",Negative
+"The product is okay",Neutral
+"Nothing special about this service",Neutral
+"It is an average product",Neutral
+"Delivery was normal",Neutral
+"The quality is acceptable",Neutral
+"I have no strong opinion",Neutral
+"Service was neither good nor bad",Neutral
+"It works as expected",Neutral
+"An ordinary shopping experience",Neutral
+"The product meets basic requirements",Neutral
+"The packaging was simple",Neutral
+"The service was average",Neutral
+"Received the product as described",Neutral
+"The product has some useful features",Neutral
+"Delivery took the expected time",Neutral
+"Nothing unusual about the purchase",Neutral
+"The product is neither good nor bad",Neutral
+"The experience was normal",Neutral
+"Customer support answered my question",Neutral
+"The product is suitable for basic use",Neutral
+
+"Beautiful design and excellent performance",Positive
+"I am impressed with this product",Positive
+"The service was outstanding",Positive
+"Very comfortable and convenient to use",Positive
+"Excellent experience from start to finish",Positive
+"The staff were polite and helpful",Positive
+"I received exactly what I ordered",Positive
+"Great product for the price",Positive
+"Everything arrived in perfect condition",Positive
+"Really happy with my purchase",Positive
+"The application is very user friendly",Positive
+"Wonderful quality and great packaging",Positive
+"Customer support solved my problem quickly",Positive
+"This is one of my best purchases",Positive
+"Reliable product and excellent service",Positive
+"I enjoyed using this product",Positive
+"The ordering process was very easy",Positive
+"Highly satisfied with the results",Positive
+"Good communication throughout delivery",Positive
+"I will purchase from this store again",Positive
+"The product quality is awful",Negative
+"I am extremely disappointed",Negative
+"The service was unacceptable",Negative
+"The item broke after one day",Negative
+"Very frustrating shopping experience",Negative
+"The staff were unhelpful",Negative
+"My package never arrived",Negative
+"Too expensive for such poor quality",Negative
+"The application keeps crashing",Negative
+"I received the wrong item",Negative
+"The product is difficult to use",Negative
+"Customer support ignored my messages",Negative
+"The packaging was damaged",Negative
+"Delivery service was disappointing",Negative
+"I would not recommend this product",Negative
+"The product has many problems",Negative
+"Poor performance and terrible quality",Negative
+"My order arrived much later than promised",Negative
+"Not happy with the overall experience",Negative
+"This purchase was a waste of money",Negative
+"The product looks ordinary",Neutral
+"The service was acceptable",Neutral
+"Everything happened as expected",Neutral
+"The item is available in different colours",Neutral
+"The website has a simple layout",Neutral
+"The product includes basic features",Neutral
+"The delivery information was provided",Neutral
+"The price is within the usual range",Neutral
+"The staff provided general information",Neutral
+"The product is similar to other brands",Neutral
+"The order process was straightforward",Neutral
+"The packaging was standard",Neutral
+"The product requires some setup",Neutral
+"The service took an average amount of time",Neutral
+"The item matches its description",Neutral
+"The product is available online",Neutral
+"The instructions were included in the box",Neutral
+"The website displays product details",Neutral
+"The product has both advantages and disadvantages",Neutral
+"The purchase was completed successfully",Neutral
+
+"Outstanding product with excellent quality",Positive
+"I love the design and performance",Positive
+"Very satisfied with the quick service",Positive
+"The product is worth every penny",Positive
+"Fantastic quality and smooth operation",Positive
+"The staff made my experience enjoyable",Positive
+"Everything works exactly as promised",Positive
+"Very pleased with the customer support",Positive
+"The product is reliable and efficient",Positive
+"Quick response and helpful assistance",Positive
+"I am delighted with the purchase",Positive
+"The delivery was faster than expected",Positive
+"Excellent features and simple controls",Positive
+"The product made my work easier",Positive
+"Great experience and friendly service",Positive
+"The item was carefully packaged",Positive
+"Very convenient and practical product",Positive
+"I am happy with the overall quality",Positive
+"Definitely a good shopping experience",Positive
+"Excellent value and dependable performance",Positive
+"Extremely poor product quality",Negative
+"The experience was frustrating and disappointing",Negative
+"The product failed to meet my expectations",Negative
+"Very unhappy with the customer service",Negative
+"The item was damaged when opened",Negative
+"Terrible experience with this company",Negative
+"The product is overpriced and unreliable",Negative
+"My problem was never resolved",Negative
+"The application is slow and confusing",Negative
+"Very disappointed with the delivery",Negative
+"The product stopped working after a week",Negative
+"Bad experience and poor communication",Negative
+"The instructions were unclear and confusing",Negative
+"The website did not work properly",Negative
+"The product is uncomfortable to use",Negative
+"I received incomplete items",Negative
+"Customer service was extremely slow",Negative
+"Poor packaging and damaged product",Negative
+"I am unhappy with the quality",Negative
+"I would never recommend this service",Negative
+"The product is fairly standard",Neutral
+"The service met normal expectations",Neutral
+"The price is similar to competitors",Neutral
+"The item has a basic design",Neutral
+"The website is easy to navigate",Neutral
+"The product arrived in normal condition",Neutral
+"The service includes standard features",Neutral
+"The product is suitable for everyday use",Neutral
+"The delivery process was routine",Neutral
+"The instructions explain the basic functions",Neutral
+"The item has a simple appearance",Neutral
+"The ordering process was normal",Neutral
+"The product is available in several sizes",Neutral
+"The customer service provided basic assistance",Neutral
+"The quality is comparable to similar products",Neutral
+"The product has a standard warranty",Neutral
+"The store offers different payment methods",Neutral
+"The product performs basic functions",Neutral
+"The shopping experience was ordinary",Neutral
+"The package contained the expected items",Neutral
+
+"The product is fantastic and works perfectly",Positive
+"Excellent experience with the entire team",Positive
+"I am very impressed with the service",Positive
+"Fast response and professional support",Positive
+"The quality is better than expected",Positive
+"Very happy with the product features",Positive
+"Everything was delivered safely",Positive
+"This product is easy and enjoyable to use",Positive
+"The company provides excellent service",Positive
+"I would happily buy this again",Positive
+"Great performance and beautiful design",Positive
+"The product is very useful for my needs",Positive
+"Helpful staff and quick assistance",Positive
+"Very good quality for the price",Positive
+"My experience was smooth and pleasant",Positive
+"The product arrived earlier than expected",Positive
+"I am completely satisfied with the results",Positive
+"Excellent packaging and reliable product",Positive
+"One of the best services I have received",Positive
+"I strongly recommend this product",Positive
+"The product quality is extremely disappointing",Negative
+"Very bad experience with the company",Negative
+"The product is broken and unusable",Negative
+"Customer service was not helpful at all",Negative
+"The delivery was delayed without notice",Negative
+"I am very unhappy with this purchase",Negative
+"The application has serious technical issues",Negative
+"Poor design and difficult controls",Negative
+"The item does not match the advertisement",Negative
+"My order was handled very badly",Negative
+"The product is not worth buying",Negative
+"Very frustrating customer experience",Negative
+"The product stopped working immediately",Negative
+"I received poor assistance from the staff",Negative
+"The packaging was completely damaged",Negative
+"The service was slow and unreliable",Negative
+"I regret spending money on this item",Negative
+"The product has disappointing performance",Negative
+"The company did not respond to my complaint",Negative
+"Nothing about this purchase was satisfactory",Negative
+"The product has a simple and basic design",Neutral
+"The service was neither fast nor slow",Neutral
+"The item is available at the listed price",Neutral
+"The product comes with standard instructions",Neutral
+"The website contains general information",Neutral
+"The product has an average performance",Neutral
+"The package was delivered to my address",Neutral
+"The service followed the normal process",Neutral
+"The item is suitable for regular use",Neutral
+"The product has a moderate number of features",Neutral
+"The store provides standard delivery options",Neutral
+"The product description is quite detailed",Neutral
+"The ordering system works normally",Neutral
+"The item is available in the online store",Neutral
+"The service was completed without major issues",Neutral
+"The product has a regular market price",Neutral
+"The package included a user manual",Neutral
+"The website layout is quite simple",Neutral
+"The item has a standard appearance",Neutral
+"The purchase process was straightforward",Neutral
+"The product works at an acceptable level",Neutral
+
+"The quality is excellent and I am very satisfied",Positive
+"Wonderful product with great features",Positive
+"Customer service was friendly and professional",Positive
+"I received my order in perfect condition",Positive
+"Very pleased with the product performance",Positive
+"This company provides reliable service",Positive
+"Easy to order and quick to receive",Positive
+"The product is excellent for everyday use",Positive
+"I am impressed by the overall experience",Positive
+"Great quality and outstanding support",Positive
+"The product exceeded all my expectations",Positive
+"Very comfortable and convenient product",Positive
+"Everything was handled professionally",Positive
+"I am happy with the fast delivery",Positive
+"Excellent product and reasonable price",Positive
+"The staff were kind and helpful",Positive
+"I will definitely recommend this store",Positive
+"The product works smoothly and reliably",Positive
+"Very enjoyable shopping experience",Positive
+"Completely satisfied with my order",Positive
+"Very poor quality and disappointing service",Negative
+"The product is faulty and unreliable",Negative
+"I had a terrible experience with this store",Negative
+"The delivery service was extremely disappointing",Negative
+"The item arrived broken and damaged",Negative
+"Customer support was unprofessional",Negative
+"The product is difficult and frustrating to use",Negative
+"I am not satisfied with the purchase",Negative
+"The website is full of errors",Negative
+"The product stopped working unexpectedly",Negative
+"Very expensive and poor quality",Negative
+"My complaint was handled badly",Negative
+"The order arrived incomplete",Negative
+"I will not purchase from this company again",Negative
+"Bad packaging and terrible delivery",Negative
+"The product does not meet basic expectations",Negative
+"The service was disappointing from beginning to end",Negative
+"Very slow response from customer support",Negative
+"I received the wrong product",Negative
+"This was a very disappointing purchase",Negative
+"The product has ordinary features",Neutral
+"The service was completed as usual",Neutral
+"The item has a standard design",Neutral
+"The price is within the expected range",Neutral
+"The delivery was completed normally",Neutral
+"The product has basic functionality",Neutral
+"The store provides regular customer support",Neutral
+"The website contains product information",Neutral
+"The item is available in different models",Neutral
+"The package was delivered on the scheduled date",Neutral
+"The product has an average design",Neutral
+"The service was satisfactory but ordinary",Neutral
+"The product is suitable for general purposes",Neutral
+"The ordering process was standard",Neutral
+"The item includes basic accessories",Neutral
+"The website provides normal navigation",Neutral
+"The product has a typical appearance",Neutral
+"The service took the usual amount of time",Neutral
+"The item is similar to other available products",Neutral
+
